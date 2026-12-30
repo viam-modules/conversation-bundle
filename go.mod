@@ -7,7 +7,7 @@ require (
 	cloud.google.com/go/texttospeech v1.19.0
 	github.com/anthropics/anthropic-sdk-go v1.37.0
 	go.bug.st/serial v1.7.0
-	go.viam.com/rdk v1.21.0
+	go.viam.com/rdk v1.22.0
 	google.golang.org/api v0.278.0
 )
 
@@ -186,8 +186,8 @@ require (
 	github.com/xtgo/set v1.0.0 // indirect
 	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
 	github.com/zhuyie/golzf v0.0.0-20161112031142-8387b0307ade // indirect
-	github.com/zitadel/oidc/v3 v3.37.0 // indirect
-	github.com/zitadel/schema v1.3.1 // indirect
+	github.com/zitadel/oidc/v3 v3.47.0 // indirect
+	github.com/zitadel/schema v1.3.2 // indirect
 	github.com/ziutek/mymysql v1.5.4 // indirect
 	go-hep.org/x/hep v0.32.1 // indirect
 	go.mongodb.org/mongo-driver v1.17.7 // indirect
@@ -209,12 +209,12 @@ require (
 	go.uber.org/zap v1.28.0 // indirect
 	go.viam.com/api v0.1.624 // indirect
 	go.viam.com/test v1.2.5 // indirect
-	go.viam.com/utils v0.18.0 // indirect
+	go.viam.com/utils v0.19.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	go4.org/unsafe/assume-no-moving-gc v0.0.0-20230525183740-e7c30c78aeb2 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/exp v0.0.0-20260611194520-c48552f49976 // indirect
-	golang.org/x/image v0.41.0 // indirect
+	golang.org/x/image v0.43.0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
